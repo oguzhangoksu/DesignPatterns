@@ -1,0 +1,9 @@
+// Concrete Products
+
+import { Checkbox } from "./Checkbox";
+
+export class WindowsCheckbox implements Checkbox {
+    paint(): void {
+        console.log("Windows tarzı checkbox render edildi.");
+    }
+}
